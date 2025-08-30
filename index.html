@@ -1,0 +1,163 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, shrink-to-fit=no, initial-scale=1">
+		<link rel="stylesheet" type="text/css" href="bootstrap/css/bootstrap.min.css">
+		<link rel="stylesheet" type="text/css" href="bootstrap/css/estilos.css">
+		<title>CEDSI</title>
+			
+	</head>
+	<body>
+			
+		<header>
+			<nav id= "index" class="navbar navbar-inverse">
+				<div class="container">
+					<div class="navbar-header">
+					  <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+						<span class="sr-only">CEDSI</span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					  </button>
+					  <a class="navbar-brand" href="#index">CEDSI - Centro de Estudos e Desenvolvimento de S.I Informação</a>
+					</div>
+					<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+						<ul class="nav navbar-nav navbar-right">
+							<li><a href="#sobre-nos">Sobre Nós</a></li>
+							<li><a href="#nossos-projetos">Nossos Projetos de Extensão</a></li>
+							<li><a href="#contato">Contato</a></li>
+						</ul>
+					</div>
+				</div>
+			</nav>
+
+			<div class="container topCasaFina-bannerWrapper">
+				<div class="topCasaFina-banner">
+					<h1>CEDSI</h1>
+					<p>Desenvolvendo conhecimento desde 2015.</p>
+					<button onclick="window.location='#contato'" class="btn btn-primary btn-lg">Contate-nos agora</button>
+				</div>
+			</div>
+		</header>
+
+		<section id="sobre-nos" class="container">
+			<h2>Sobre Nós</h2>
+			<div class="row">
+				<img class="img-responsive col-sm-6" src="img/cedsi.jpg" alt="">
+
+				<div class="panel-group col-sm-6" id="paineis-sobre">
+					<div class="panel panel-default">
+						<div class="panel-heading" data-toggle="collapse" data-target="#primeiro-paragrafo" data-parent="#paineis-sobre">
+							<h3 class="panel-title">Desde 2015</h3>
+						</div>
+
+						<div class="collapse in" id="primeiro-paragrafo">
+							<div class="panel-body">
+								Desde 2015 dando oportunidade aos alunos para desenvolver suas ideias 
+							</div>
+						</div>
+					</div>
+
+					<div class="panel panel-default">
+						<div class="panel-heading" data-toggle="collapse" data-target="#segundo-paragrafo" data-parent="#paineis-sobre">
+							<h3 class="panel-title">Alegria em colaborar para o crescimento acadêmico dos alunos.</h3>
+						</div>
+					</div>
+				</div>
+			</div>
+
+		</section>
+
+		<div class="jumbotron">
+			<div class="container">
+				<h3>Centro de Estudos e Desenvolvimento de Sistemas de Informação - CEDSI</h3>
+				<p>O CEDSI serve como uma empresa prestadora de serviços em desenvolvimento 
+					de software e consultorias em empresas da região, entre outros.</p>
+			</div>
+		</div>
+		<section id="nossos-projetos" class="container">
+			<h2>Nossos Projetos de Extenção</h2>
+
+			<div class="row">
+						<div class="col-sm-6 col-md-4 col-lg-3">
+					<figure class="thumbnail">
+						<img src="img/projetos/python.png" alt="">
+					</figure>
+				</div>
+				<div class="col-sm-6 col-md-4 col-lg-3">
+					<figure class="thumbnail">
+						<img src="img/projetos/nodejs.png" alt="">
+					</figure>
+				</div>
+				<div class="col-sm-6 col-md-4 col-lg-3">
+					<figure class="thumbnail">
+						<img src="img/projetos/bootstrap.png" alt="">
+					</figure>
+				</div>
+				<div class="col-sm-6 col-md-4 col-lg-3">
+					<figure class="thumbnail">
+						<img src="img/projetos/arduino.png" alt="">
+					</figure>
+				</div>
+			</div>
+		</section>
+		<div class="container">
+			<div class="row">
+				<section id="video" class="col-sm-6">
+
+					<h2>Video institucional</h2>
+					<div class="embed-responsive embed-responsive-16by9">
+						<iframe width="560" height="315" src="https://www.youtube.com/embed/6OkQxxy5mpA" frameborder="0" allowfullscreen></iframe>
+					</div>
+				</section>
+
+				<section id="contato" class="col-sm-6">
+						<h2>Contato</h2>
+						<h4>Entre em contato conosco</h4>
+
+						<form>
+							<div class="form-group">
+								<label for="contato-nome">Nome:</label>
+								<input id="contato-nome" class="form-control" type="text" placeholder="Seu nome">
+							</div>
+
+							<div class="form-group">
+								<label for="contato-email">E-mail:</label>
+								<div class="input-group">
+									<div class="input-group-addon">@</div>
+									<input id="contato-email" class="form-control" type="email" placeholder="Seu e-mail">
+								</div>
+							</div>
+
+							<select class="contato-select form-control" name="tipo-solicitacao">
+								<option value="" disabled selected>Tipo de solicitação</option>
+								<option value="casa">Aluno</option>
+								<option value="apartamento">Professores</option>
+							</select>
+							<button type="submit" class="btn btn-primary">Enviar</button>
+
+						</form>
+						
+
+					</section>
+			</div>
+		</div>
+
+		<footer>
+			<address>
+				<strong>CEDSI - Centro de Desenvolvimento de S.I</strong><br>
+				 Via Protestato Joaquim Bueno, n. 945 Perímetro Urbano<br>
+				Santa Helena de Goiás, GO<br>
+				CEP: 75.920-000.<br>
+				Tel: (64) 3641 - 3053 ou (64) 3641 - 3053 
+			</address>
+			<address>
+				E-mail: contato.cedsi@ueg.com.br
+			</address>
+		</footer>
+			<script src="bootstrap/js/jquery.js"></script>
+			<script src="bootstrap/js/bootstrap.min.js"></script>
+			<script src="bootstrap/js/navbar-animation-fix.js"></script>
+	</body>
+</html>
